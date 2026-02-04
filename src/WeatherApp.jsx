@@ -22,7 +22,7 @@ export default function WeatherApp() {
 
 
 
-  const API_KEY = import.meta.env.VITE_API_KEY || "db5fc4393548725cc70de01f9c759c1f";
+  const API_KEY = import.meta.env.VITE_API_KEY;
   const WEATHER_API_URL = "https://api.openweathermap.org/data/2.5/weather";
   const FORECAST_API_URL = "https://api.openweathermap.org/data/2.5/forecast";
 
