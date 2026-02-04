@@ -63,7 +63,7 @@ Make sure you have **Node.js** installed.
 
 ## 📸 Screenshots
 
-*(Add screenshots of your application here)*
+*![alt text](image.png)*
 
 ## 🤝 Contributing
 
