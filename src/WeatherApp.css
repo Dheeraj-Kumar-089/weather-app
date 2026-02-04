@@ -1,0 +1,90 @@
+/* Main App Container */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  transition: background-image 0.8s ease-in-out;
+  overflow: hidden;
+}
+
+/* Center Content Wrapper */
+.main-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  /* Increased max-width for better layout on large screens */
+  padding: 20px;
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.app-logo {
+  color: black;
+  margin-bottom: 30px;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  font-weight: 600;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+
+
+
+.app-container.sun {
+  background-image: url('https://images.unsplash.com/photo-1541119638723-c51cbe2262aa?q=80&w=2673&auto=format&fit=crop') !important;
+  background-color: #87CEEB !important;
+}
+
+.app-container.cloud {
+  background-image: url('https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?q=80&w=2670&auto=format&fit=crop') !important;
+
+}
+
+.app-container.rain {
+  background-image: url('https://images.unsplash.com/photo-1486016006115-74a41448aea2?q=80&w=2667&auto=format&fit=crop') !important;
+  background-color: #708090 !important;
+}
+
+.app-container.snow {
+  background-image: url('https://images.unsplash.com/photo-1547754980-3df97fed72a8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') !important;
+  background-color: #F0F8FF !important;
+}
+
+
+.app-container.haze {
+  background-image: url('https://images.unsplash.com/36/STzPBJUsSza3mzUxiplj_DSC09775.JPG?q=80&w=1161&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') !important;
+}
+
+/* --- Overlay --- */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3));
+  pointer-events: none;
+  /* Gradient overlay for depth */
+  backdrop-filter: blur(5px);
+  /* Slight background blur to focus on content */
+  z-index: 1;
+}
